@@ -4,6 +4,19 @@ Corrections we announced, newest first. Timestamped snapshots are never overwrit
 history shows any difference between them, so each change below can be checked by comparing the
 snapshots it names.
 
+## 2026-12-08 — more Chinese sentences that described a number wrongly, and two in Japanese
+
+After the entry below, a full review of the Chinese pages on 8 December found more sentences where a number was put in the wrong role or given the wrong meaning. Most came from a machine retranslation of the Chinese pages that was live from 08:45 UTC that day until the fix. The bet slip audit, its share text and its preview image read "of 2 selections, 4 could be priced" where they meant 2 of 4. The line that says how many prediction sites back a pick and the hits line of the "Beat the closing line" game made the same swap. The lead of the page on the most likely wins put the number of matches and the number of wins in each other's place. Other errors were older. On the pages of prediction sites not yet judged, the Chinese and Japanese text gave the number of settled predictions a verdict needs the wrong way round. One Chinese cell said how many closing prices were still missing where it meant how many we already have. In other Chinese sentences a number was described as something else:
+- fair odds were called a fair probability, and the reverse;
+- percentages were counted as matches or as bookmakers;
+- a minimum for showing a figure read as its basis;
+- "1 in N" was written as a ratio;
+- a time window was placed before kick-off instead of after the flag;
+- an Asian handicap of -0.75 was explained as two thirds of a goal;
+- a margin difference was labelled "below" next to a plus sign.
+
+No figure changed, and the English pages were right. On 8 December 2026 we corrected these sentences by hand, along with Chinese wording that said something different from the English. Our translation check now also catches the forms it missed in the morning: a noun between the number and the word for "of", and "X 的 Y". This did not touch the track-record snapshots.
+
 ## 2026-12-08 — "X of Y" with the two numbers swapped on the Chinese, Japanese and Korean pages
 
 On the Chinese, Japanese and Korean versions of the site, 27 sentences of the form "X of Y" showed the two numbers in each other's place. In those languages the total comes first, and our machine translation had kept the English order of the two numbers. On 8 December, for example, the Chinese home page said that of yesterday's 15 most likely wins, 17 had won, where the English page said 15 of 17 won; and that since 18 October, of 1,062, 1,453 had won, instead of 1,062 of 1,453. The same swap was in the record of the most likely wins, the bet slip audit (how many selections could be priced), the rows and the summary that compare prediction sites, the realizable-CLV line of the live value flags, the number of matches shown on a page and a few counts of settled picks. One more Chinese sentence, in the tables of verdicts, said how many settled picks were still missing where it meant how many were already settled. No figure changed, and the English pages were right. On 8 December 2026 we rewrote these 28 sentences by hand, and our translation check now rejects a sentence that puts the part before the total in these three languages. This did not touch the track-record snapshots.
