@@ -4,6 +4,21 @@ Corrections we announced, newest first. Timestamped snapshots are never overwrit
 history shows any difference between them, so each change below can be checked by comparing the
 snapshots it names.
 
+## 2026-12-16 — the favourites article: a wrong sentence about Serie A and eight figures rounded twice
+
+Our article [How Often Do Football Favourites Win? 2026 Data](https://tipsaudit.com/blog/how-often-do-football-favourites-win), published on 3 December 2026, said that Serie A was the one top-five league whose 95% interval did not include its average fair chance. That was wrong: its interval (53.4% to 70.9%) included it (54.1%), and so did the interval of every other league in the table.
+
+Eight figures in that edition were also 0.1 point too far from zero, because they were rounded to one decimal from values already rounded to two (57.5455 became 57.55, then 57.6):
+- the 50% to 60% band: upper end of the win interval 57.6%, should have been 57.5%;
+- the 70% to 80% band: won 77.5%, should have been 77.4%;
+- the 80%-or-more band: upper end of the return interval +5.2%, should have been +5.1%;
+- home favourites: upper end of the win interval 54.6%, should have been 54.5%; return −2.9%, should have been −2.8%;
+- away favourites: won 47.9%, should have been 47.8% (also in the FAQ);
+- Premier League: upper end of the win interval 56.7%, should have been 56.6%;
+- the live list: lower end of the return interval −5.6%, should have been −5.5%.
+
+The method and the other figures of that edition were right. On 16 December 2026 at 11:01 UTC we published a new edition with matches played up to 15 December 2026, each figure rounded once from the unrounded value; it says what was wrong in the first one. This did not touch the track-record snapshots.
+
 ## 2026-12-08 — more Chinese sentences that described a number wrongly, and two in Japanese
 
 After the entry below, a full review of the Chinese pages on 8 December found more sentences where a number was put in the wrong role or given the wrong meaning. Most came from a machine retranslation of the Chinese pages that was live from 08:45 UTC that day until the fix. The bet slip audit, its share text and its preview image read "of 2 selections, 4 could be priced" where they meant 2 of 4. The line that says how many prediction sites back a pick and the hits line of the "Beat the closing line" game made the same swap. The lead of the page on the most likely wins put the number of matches and the number of wins in each other's place. Other errors were older. On the pages of prediction sites not yet judged, the Chinese and Japanese text gave the number of settled predictions a verdict needs the wrong way round. One Chinese cell said how many closing prices were still missing where it meant how many we already have. In other Chinese sentences a number was described as something else:
