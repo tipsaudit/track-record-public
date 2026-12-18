@@ -4,6 +4,12 @@ Corrections we announced, newest first. Timestamped snapshots are never overwrit
 history shows any difference between them, so each change below can be checked by comparing the
 snapshots it names.
 
+## 2026-12-18 — TIPS-EXP-005 translated rules on the AutoBet page
+
+At 10:23 UTC we corrected the [AutoBet page](https://tipsaudit.com/experiments/autobet). In 29 translations the summary still gave the earlier threshold of 100 bets, an average execution edge of at least 2% and positive CLV. Those translations also omitted execution safeguards. In Romanian the entry filter and the two ways of reporting ROI were missing from the list of rules. The page titles still called the experiment v2, which is the version of the signal rule.
+
+The [registered EXP-005 protocol](https://tipsaudit.com/experiments/TIPS-EXP-005.md) requires at least 150 recorded bets, positive flat-stake ROI with a 95% confidence interval excluding zero, and positive mean CLV against Pinnacle’s margin-free closing odds before considering a real-money test. We clarified the execution window and filters in all 33 languages. The separate 100-bet threshold for displaying ROI on the strategy board remains in place. The protocol, execution, ledger and results are unchanged.
+
 ## 2026-12-16 — River Plate – Rosario Central (12 December 2026): Pinnacle prices stored in the other team order
 
 Row 24610 of our public file, River Plate – Rosario Central (Argentina Liga Profesional, 12 December 2026), was logged on 8 December 2026 at 06:00 UTC in the order our fixture feed then gave. Our odds feed listed the match as Rosario Central – River Plate, and on 8 December at 10:35 UTC we linked the two despite the opposite order. The Pinnacle prices written into the row at 11:15 UTC, 4.32 / 3.09 / 2.03, are therefore in the odds feed's order: 4.32 is Rosario Central's price and 2.03 is River Plate's.
